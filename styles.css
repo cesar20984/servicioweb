@@ -68,26 +68,24 @@ a {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   font-weight: 800;
   white-space: nowrap;
 }
 
-.brand-logo {
-  width: 148px;
-  height: auto;
+.brand-mark {
+  display: block;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  box-shadow: 0 0 22px rgba(53, 215, 232, 0.3);
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
-  color: transparent;
-  font-size: 0;
-  background: url("assets/favicon.svg") center / cover no-repeat;
-  box-shadow: 0 0 22px rgba(53, 215, 232, 0.3);
+.brand-name {
+  color: var(--white);
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 850;
 }
 
 .nav {
@@ -952,8 +950,13 @@ details a {
     inset: 12px 14px auto;
   }
 
-  .brand-logo {
-    width: 132px;
+  .brand-mark {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand-name {
+    font-size: 17px;
   }
 
   .hero-overlay {

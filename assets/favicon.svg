@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
   <title id="title">Sitiova.cl</title>
   <defs>
-    <linearGradient id="sitiova-cyan" x1="10" y1="9" x2="55" y2="55" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#17d9ef"/>
-      <stop offset="1" stop-color="#6cf2c3"/>
+    <linearGradient id="sitiova-mark" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12d7ee"/>
+      <stop offset="1" stop-color="#67efc3"/>
     </linearGradient>
-    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#061013" flood-opacity=".65"/>
+    <filter id="sitiova-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#001014" flood-opacity=".5"/>
     </filter>
   </defs>
   <rect width="64" height="64" rx="13" fill="#061013"/>
-  <g filter="url(#soft-shadow)">
-    <path fill="url(#sitiova-cyan)" d="M18 13h28c5 0 9 4 9 9v1H28c-4 0-7 3-7 7s3 7 7 7h16c8 0 14 6 14 14S52 65 44 65H16v-1c0-5 4-9 9-9h19c3 0 5-2 5-5s-2-5-5-5H28c-13 0-23-10-23-23S15 13 18 13Z"/>
-    <rect x="7" y="52" width="50" height="8" rx="4" fill="url(#sitiova-cyan)"/>
+  <g fill="none" stroke="url(#sitiova-mark)" stroke-linecap="round" stroke-linejoin="round" filter="url(#sitiova-shadow)">
+    <path d="M46 16H22c-6 0-10 4-10 10s4 10 10 10h20c6 0 10 4 10 10s-4 10-10 10H14" stroke-width="10"/>
+    <path d="M16 58h34" stroke-width="8"/>
   </g>
 </svg>
