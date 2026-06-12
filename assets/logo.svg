@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" role="img" aria-labelledby="title desc">
+  <title id="title">Sitiova.cl</title>
+  <desc id="desc">Logotipo Sitiova.cl con isotipo turquesa y texto blanco</desc>
+  <defs>
+    <linearGradient id="sitiova-cyan" x1="12" y1="14" x2="126" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#17d9ef"/>
+      <stop offset="1" stop-color="#6cf2c3"/>
+    </linearGradient>
+    <filter id="mark-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#010609" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <g filter="url(#mark-shadow)">
+    <path fill="url(#sitiova-cyan)" d="M38 24h66c11 0 20 9 20 20v2H59c-9 0-16 7-16 16s7 16 16 16h37c18 0 32 14 32 32s-14 32-32 32H33v-2c0-11 9-20 20-20h43c7 0 12-5 12-12s-5-12-12-12H59c-29 0-52-23-52-52s23-52 31-52Z"/>
+    <rect x="7" y="122" width="118" height="16" rx="8" fill="url(#sitiova-cyan)"/>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="500">
+    <text x="168" y="97" fill="#ffffff" font-size="70" letter-spacing="-1">Sitiova</text>
+    <circle cx="419" cy="89" r="7" fill="#18d7e6"/>
+    <text x="434" y="97" fill="#aab0b8" font-size="51" letter-spacing="-1">cl</text>
+    <circle cx="230" cy="44" r="7" fill="#4de9c6"/>
+    <circle cx="281" cy="44" r="7" fill="#18d7e6"/>
+  </g>
+</svg>

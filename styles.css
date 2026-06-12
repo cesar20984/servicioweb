@@ -73,6 +73,11 @@ a {
   white-space: nowrap;
 }
 
+.brand-logo {
+  width: 148px;
+  height: auto;
+}
+
 .brand-mark {
   display: grid;
   place-items: center;
@@ -203,6 +208,14 @@ h1 {
 
 .h1-brand {
   font-size: clamp(58px, 12vw, 132px);
+}
+
+.brand-dot {
+  color: var(--cyan);
+}
+
+.brand-cl {
+  color: #aab0b8;
 }
 
 .h1-main {
@@ -937,6 +950,10 @@ details a {
 
   .site-header {
     inset: 12px 14px auto;
+  }
+
+  .brand-logo {
+    width: 132px;
   }
 
   .hero-overlay {
