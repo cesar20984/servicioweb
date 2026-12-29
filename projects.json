@@ -10,5 +10,11 @@
     "url": "https://aseopro.sitiova.cl/",
     "description": "Guías y herramientas gratuitas para limpieza profunda, pre y post mudanza en Chile.",
     "icon": "assets/project-icons/aseopro.svg"
+  },
+  {
+    "name": "ReparaBici",
+    "url": "https://reparabici.sitiova.cl/",
+    "description": "Talleres de bicicletas, cotizaciones directas, diagnóstico orientativo y calculadora de precios en Chile.",
+    "icon": "assets/project-icons/reparabici.svg"
   }
 ]
