@@ -22,5 +22,11 @@
     "url": "https://rejaspro.sitiova.cl/",
     "description": "Rejas, portones y automatización: compara precios, modelos e instaladores en Chile.",
     "icon": "assets/project-icons/rejaspro.svg"
+  },
+  {
+    "name": "DecoEvento",
+    "url": "https://decoevento.sitiova.cl/",
+    "description": "Decoración de cumpleaños, baby showers, matrimonios y eventos de empresa: precios, inspiración y cotización directa en Chile.",
+    "icon": "assets/project-icons/decoevento.svg"
   }
 ]
