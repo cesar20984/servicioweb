@@ -4,5 +4,11 @@
     "url": "https://hidropasto.sitiova.cl/",
     "description": "Guías de hidrosiembra en Chile, calculadora de precios y herramientas para planificar jardines y taludes.",
     "icon": "assets/project-icons/hidropasto.svg"
+  },
+  {
+    "name": "AseoPro",
+    "url": "https://aseopro.sitiova.cl/",
+    "description": "Guías y herramientas gratuitas para limpieza profunda, pre y post mudanza en Chile.",
+    "icon": "assets/project-icons/aseopro.svg"
   }
 ]
