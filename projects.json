@@ -16,5 +16,11 @@
     "url": "https://reparabici.sitiova.cl/",
     "description": "Talleres de bicicletas, cotizaciones directas, diagnóstico orientativo y calculadora de precios en Chile.",
     "icon": "assets/project-icons/reparabici.svg"
+  },
+  {
+    "name": "RejasPro",
+    "url": "https://rejaspro.sitiova.cl/",
+    "description": "Rejas, portones y automatización: compara precios, modelos e instaladores en Chile.",
+    "icon": "assets/project-icons/rejaspro.svg"
   }
 ]
